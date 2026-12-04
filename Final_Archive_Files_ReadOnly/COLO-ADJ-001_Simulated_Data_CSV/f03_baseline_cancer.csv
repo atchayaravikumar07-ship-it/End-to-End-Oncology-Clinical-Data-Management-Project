@@ -1,0 +1,61 @@
+usubjid,mhcell,mhdtc,mhloc,mhstage,mht4fl,mhgradfl,mhvnsvfl,mhlympfl,mhprnfl,mhobstfl,mhperffl,mhmsr
+COLO-ADJ-001-001,Mucinous adenocarcinoma,2023-01-19,Ascending colon,IIA,No,No,No,Yes,No,No,No,Not tested
+COLO-ADJ-001-002,Adenocarcinoma,2023-01-29,Transverse colon,IIB,Yes,No,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-003,Adenocarcinoma,2023-02-21,Hepatic flexure,IIB,Yes,Yes,No,Yes,No,Yes,No,MSS (pMMR)
+COLO-ADJ-001-004,Adenocarcinoma,2023-02-06,Transverse colon,IIB,Yes,No,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-005,Other,2023-02-22,Cecum,IIA,No,No,Not evaluated,No,No,No,Yes,MSI-High (dMMR)
+COLO-ADJ-001-006,Adenocarcinoma,2023-03-06,Descending colon,IIA,No,No,No,Yes,No,No,No,MSS (pMMR)
+COLO-ADJ-001-007,Adenocarcinoma,2023-03-12,Sigmoid colon,IIB,Yes,No,No,No,No,No,Yes,Unknown
+COLO-ADJ-001-008,Adenocarcinoma,2023-03-11,Splenic flexure,IIB,Yes,No,Not evaluated,Yes,No,No,Yes,MSS (pMMR)
+COLO-ADJ-001-010,Adenocarcinoma,2023-03-24,Ascending colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-011,Adenocarcinoma,2023-04-12,Ascending colon,IIB,Yes,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-012,Adenocarcinoma,2023-03-29,Sigmoid colon,IIA,No,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-013,Adenocarcinoma,2023-04-28,Descending colon,IIA,No,Unknown,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-014,Adenocarcinoma,2023-04-21,Cecum,IIB,Yes,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-015,Signet ring cell carcinoma,2023-03-27,Descending colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-016,Adenocarcinoma,2023-04-18,Cecum,IIA,No,No,No,Yes,No,No,No,MSS (pMMR)
+COLO-ADJ-001-017,Mucinous adenocarcinoma,2023-05-29,Ascending colon,IIA,No,No,No,No,No,No,No,Unknown
+COLO-ADJ-001-019,Adenocarcinoma,2023-05-20,Descending colon,IIB,Yes,No,No,No,No,No,No,Unknown
+COLO-ADJ-001-020,Adenocarcinoma,2023-05-23,Ascending colon,IIA,No,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-021,Adenocarcinoma,2023-06-12,Ascending colon,IIB,Yes,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-022,Signet ring cell carcinoma,2023-06-07,Transverse colon,IIA,No,No,No,Yes,No,No,No,MSS (pMMR)
+COLO-ADJ-001-023,Adenocarcinoma,2023-07-01,Sigmoid colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-024,Adenocarcinoma,2023-07-17,Sigmoid colon,IIC,Yes,No,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-025,Adenocarcinoma,2023-07-21,Cecum,IIA,No,Yes,No,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-026,Adenocarcinoma,2023-08-04,Cecum,IIA,No,No,No,No,No,No,Yes,MSI-High (dMMR)
+COLO-ADJ-001-028,Adenocarcinoma,2023-08-15,Splenic flexure,IIA,No,Yes,No,No,No,No,Yes,MSS (pMMR)
+COLO-ADJ-001-029,Adenocarcinoma,2023-08-10,Cecum,IIA,No,No,Not evaluated,No,No,No,Yes,MSS (pMMR)
+COLO-ADJ-001-030,Adenocarcinoma,2023-08-07,Ascending colon,IIC,Yes,No,Not evaluated,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-031,Adenocarcinoma,2023-08-28,Cecum,IIA,Yes,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-032,Adenocarcinoma,2023-09-02,Ascending colon,IIC,Yes,No,Not evaluated,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-033,Adenocarcinoma,2023-09-08,Sigmoid colon,IIA,No,No,No,No,Yes,No,No,Unknown
+COLO-ADJ-001-034,Adenocarcinoma,2023-08-29,Cecum,IIB,Yes,Yes,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-035,Mucinous adenocarcinoma,2023-09-16,Descending colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-037,Adenocarcinoma,2023-10-13,Hepatic flexure,IIA,No,No,Yes,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-038,Adenocarcinoma,2023-09-24,Splenic flexure,IIA,No,No,Not evaluated,No,No,No,No,Unknown
+COLO-ADJ-001-039,Mucinous adenocarcinoma,2023-10-17,Cecum,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-040,Adenocarcinoma,2023-10-19,Sigmoid colon,IIC,Yes,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-041,Adenocarcinoma,2023-10-30,Splenic flexure,IIA,No,Yes,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-042,Adenocarcinoma,2023-11-04,Descending colon,IIC,Yes,No,Yes,Yes,No,No,Yes,Unknown
+COLO-ADJ-001-043,Mucinous adenocarcinoma,2023-11-21,Cecum,IIA,No,No,No,No,No,No,No,Not tested
+COLO-ADJ-001-044,Adenocarcinoma,2023-11-28,Hepatic flexure,IIA,No,Yes,Not evaluated,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-046,Adenocarcinoma,2023-11-15,Descending colon,IIB,Yes,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-047,Adenocarcinoma,2023-12-08,Cecum,IIC,Yes,No,No,No,No,No,No,Not tested
+COLO-ADJ-001-048,Adenocarcinoma,2023-12-12,Hepatic flexure,IIB,Yes,No,Not evaluated,No,Yes,No,No,MSI-High (dMMR)
+COLO-ADJ-001-049,Mucinous adenocarcinoma,2023-12-11,Splenic flexure,IIB,Yes,No,No,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-050,Adenocarcinoma,2024-01-07,Splenic flexure,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-051,Adenocarcinoma,2024-01-20,Hepatic flexure,IIA,No,No,No,No,No,No,No,MSI-High (dMMR)
+COLO-ADJ-001-052,Signet ring cell carcinoma,2024-01-31,Ascending colon,IIB,Yes,No,No,No,No,No,No,Unknown
+COLO-ADJ-001-053,Adenocarcinoma,2024-02-17,Transverse colon,IIB,Yes,Yes,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-055,Adenocarcinoma,2024-02-04,Transverse colon,IIC,Yes,No,Not evaluated,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-056,Adenocarcinoma,2024-01-24,Descending colon,IIB,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-057,Adenocarcinoma,2024-02-28,Hepatic flexure,IIA,No,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-058,Adenocarcinoma,2024-02-16,Sigmoid colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-059,Adenocarcinoma,2024-03-19,Cecum,IIB,Yes,No,Yes,No,No,No,No,Unknown
+COLO-ADJ-001-060,Adenocarcinoma,2024-02-23,Splenic flexure,IIA,No,Yes,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-061,Mucinous adenocarcinoma,2024-03-18,Sigmoid colon,IIA,No,No,No,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-062,Adenocarcinoma,2024-03-14,Cecum,IIA,No,No,Yes,No,No,No,No,MSS (pMMR)
+COLO-ADJ-001-063,Adenocarcinoma,2024-03-24,Splenic flexure,IIA,No,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-064,Adenocarcinoma,2024-04-23,Descending colon,IIB,Yes,No,No,No,Yes,No,No,MSS (pMMR)
+COLO-ADJ-001-065,Adenocarcinoma,2024-04-05,Descending colon,IIB,Yes,No,Not evaluated,No,Yes,No,Yes,MSS (pMMR)
+COLO-ADJ-001-066,Adenocarcinoma,2024-05-04,Splenic flexure,IIA,No,No,Not evaluated,No,No,Yes,No,Not tested

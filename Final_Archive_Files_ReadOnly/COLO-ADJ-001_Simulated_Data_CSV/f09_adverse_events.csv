@@ -1,0 +1,111 @@
+usubjid,aeterm,aestdtc,aeendtc,aeongo,aetoxgr,aeser,aesdth,aeshosp,aeslife,aesdisab,aescong,aesmie,aerel,aeacn,aeout
+COLO-ADJ-001-001,Hand-foot syndrome,2023-06-02,2023-06-14,No,3,No,No,No,No,No,No,No,Related,Delayed,Recovered
+COLO-ADJ-001-002,Dizziness,2023-07-30,2023-08-07,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-002,Cough,2023-08-12,,Yes,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Not recovered
+COLO-ADJ-001-003,Headache,2023-09-22,2023-09-19,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-003,Intestinal obstruction,2023-12-15,2023-12-24,No,3,Yes,No,Yes,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-004,Nausea,2023-08-09,2023-08-18,No,1,Yes,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-005,Headache,2023-06-19,2023-07-01,No,5,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-005,Back pain,2023-11-04,2023-11-16,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-006,Diarrhoea,2023-09-13,2023-09-19,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-007,Dizziness,2023-08-10,2023-08-18,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-007,Headache,2023-10-02,,Yes,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Not recovered
+COLO-ADJ-001-008,Fatigue,2023-05-25,2023-06-10,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),None,Recovered
+COLO-ADJ-001-008,Abdominal pain,2023-09-13,2023-09-18,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-008,Anaemia,2023-06-03,2023-06-19,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-010,Headache,2023-09-17,2023-10-07,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-011,Constipation,2023-12-27,2023-12-31,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-011,Dizziness,2023-07-07,2023-07-25,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-012,Neutropenia,2023-07-10,2023-07-22,No,3,No,No,No,No,No,No,No,Related,Delayed,Recovered
+COLO-ADJ-001-012,Abdominal pain,2023-11-10,2023-11-19,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-012,Stomatitis,2023-10-04,,Yes,2,No,No,No,No,No,No,No,Possible,None,Not recovered
+COLO-ADJ-001-013,Hand-foot syndrome,2023-09-22,2023-09-27,No,2,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-013,Abdominal pain,2023-08-08,2023-08-16,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-013,Nausea,2023-08-23,2023-09-08,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-014,Vomiting,2023-09-25,2023-09-27,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-014,Sepsis,2023-09-26,2023-10-02,No,5,Yes,Yes,Yes,No,No,No,No,Possible,None,Fatal
+COLO-ADJ-001-015,Constipation,2023-08-25,2023-09-07,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-015,Back pain,2024-01-09,2024-01-16,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-016,Cough,2023-07-24,2023-08-08,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-017,Diarrhoea,2023-10-12,2023-10-21,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-019,Headache,2023-09-11,2023-09-25,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-020,Vomiting,2023-09-15,2023-09-28,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-020,Neutropenia,2023-12-30,2024-01-15,No,3,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-020,Fatigue,2023-10-19,2023-10-29,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-021,Neutropenia,2023-10-19,2023-10-31,No,3,No,No,No,No,No,No,No,Related,Dose reduced,Recovered
+COLO-ADJ-001-022,Back pain,2024-03-29,2024-04-04,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-023,Stomatitis,2023-12-06,2023-12-22,No,2,No,No,No,No,No,No,No,Possible,Dose reduced,Recovered
+COLO-ADJ-001-023,Anaemia,2023-09-14,2023-09-26,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-024,Stomatitis,2023-10-10,2023-10-29,No,2,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-024,Anaemia,2024-01-15,2024-02-05,No,2,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-025,Abdominal pain,2024-01-02,2024-01-06,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-025,Neutropenia,2023-11-10,2023-12-01,No,3,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-025,Febrile neutropenia,2023-12-24,2024-01-02,No,3,Yes,No,Yes,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-026,Cough,2024-04-20,2024-05-07,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-026,Dizziness,2024-02-22,2024-03-04,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-028,Fatigue,2023-11-16,2023-12-05,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-028,Vomiting,2024-01-19,2024-02-06,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-028,Abdominal pain,2024-01-22,2024-01-26,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-029,Nausea,2023-10-26,2023-11-02,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-029,Abdominal pain,2024-02-22,2024-03-05,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-029,Diarrhoea,2023-10-19,2023-10-28,No,2,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-030,Hand-foot syndrome,2023-11-29,2023-12-16,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-030,Neutropenia,2023-11-03,2023-11-11,No,3,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-031,Constipation,2023-12-12,2023-12-18,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-032,Diarrhoea,2024-01-09,2024-01-19,No,3,No,No,No,No,No,No,No,Related,Discontinued,Recovered
+COLO-ADJ-001-032,Nausea,2024-03-10,2024-03-19,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-032,Abdominal pain,2023-12-04,,Yes,1,No,No,No,No,No,No,No,Possible,None,Not recovered
+COLO-ADJ-001-033,Headache,2024-03-15,2024-03-20,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-033,Cough,2024-05-27,,Yes,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Not recovered
+COLO-ADJ-001-034,Vomiting,2024-01-28,2024-02-08,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-034,Diarrhoea,2024-01-22,2024-02-09,No,2,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-034,Vomiting,2023-11-29,2023-12-09,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-035,Diarrhoea,2024-02-25,2024-03-14,No,2,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-035,Nausea,2024-03-05,2024-03-26,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-035,Nausea,2023-11-26,2023-12-13,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-037,Back pain,2023-12-04,2023-12-08,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-038,Cough,2024-01-09,2024-01-15,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-038,Cough,2024-01-16,2024-01-24,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-039,Hand-foot syndrome,2024-02-11,2024-02-23,No,3,No,No,No,No,No,No,No,Related,Dose reduced,Recovered
+COLO-ADJ-001-040,Neutropenia,2024-02-21,2024-03-08,No,3,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-040,Fatigue,2024-05-18,,Yes,1,No,No,No,No,No,No,No,Unlikely,None,Not recovered
+COLO-ADJ-001-040,Abdominal pain,2023-12-24,2024-01-12,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-041,Back pain,2024-07-12,2024-07-25,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-041,Dizziness,2024-03-17,2024-04-04,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-042,Constipation,2024-07-02,2024-07-09,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-043,Headache,2024-05-04,2024-05-09,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-044,Back pain,2024-02-03,2024-02-12,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-046,Fatigue,2024-02-28,2024-03-03,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-046,Stomatitis,2024-04-27,2024-05-01,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-046,Diarrhoea,2024-04-30,2024-05-16,No,2,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-047,Anaemia,2024-03-12,2024-03-22,No,2,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-048,Headache,2024-02-08,2024-02-11,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-048,Intestinal obstruction,2024-05-04,2024-05-13,No,3,Yes,No,Yes,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-049,Constipation,2024-10-21,2024-11-03,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-049,Intestinal obstruction,2024-08-31,2024-09-09,No,3,Yes,No,Yes,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-050,Diarrhoea,2024-06-06,2024-06-16,No,3,No,No,No,No,No,No,No,Related,Discontinued,Recovered
+COLO-ADJ-001-050,Abdominal pain,2024-07-14,2024-07-24,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-051,Diarrhoea,2024-04-30,2024-05-10,No,3,No,No,No,No,No,No,No,Related,Discontinued,Recovered
+COLO-ADJ-001-051,Vomiting,2024-07-26,2024-07-30,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-052,Nausea,2024-08-11,2024-08-26,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-053,Stomatitis,2024-05-29,2024-06-11,No,2,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-053,Nausea,2024-05-16,2024-05-27,No,1,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-053,Hand-foot syndrome,2024-05-18,2024-06-02,No,2,No,No,No,No,No,No,No,Related,None,Recovered
+COLO-ADJ-001-055,Back pain,2024-10-08,2024-10-15,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-056,Dizziness,2024-09-29,2024-10-05,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-056,Dizziness,2024-07-11,2024-07-14,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-057,Abdominal pain,2024-08-01,2024-08-17,No,1,No,No,No,No,No,No,No,Unlikely,None,Recovered
+COLO-ADJ-001-057,Stomatitis,2024-07-04,2024-07-25,No,2,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-058,Neutropenia,2024-07-11,2024-07-23,No,3,No,No,No,No,No,No,No,Related,Delayed,Recovered
+COLO-ADJ-001-058,Anaemia,2024-08-22,,Yes,2,No,No,No,No,No,No,No,Possible,None,Not recovered
+COLO-ADJ-001-058,Vomiting,2024-05-14,2024-05-26,No,1,No,No,No,No,No,No,No,Possible,None,Recovered
+COLO-ADJ-001-059,Neutropenia,2024-07-18,2024-07-30,No,3,No,No,No,No,No,No,No,Related,Dose reduced,Recovered
+COLO-ADJ-001-060,Back pain,2024-05-23,2024-05-28,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-061,Dizziness,2024-10-19,2024-10-24,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-061,Constipation,2024-12-11,2024-12-25,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-062,Constipation,2024-11-11,2024-12-02,Yes,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-063,Headache,2024-09-05,2024-09-19,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-063,Headache,2024-09-30,,Yes,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Not recovered
+COLO-ADJ-001-064,Back pain,2025-02-01,2025-02-21,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-065,Back pain,2024-06-29,2024-07-20,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered
+COLO-ADJ-001-066,Back pain,2024-09-21,2024-10-11,No,1,No,No,No,No,No,No,No,Not applicable (observation arm),Not applicable (observation arm),Recovered

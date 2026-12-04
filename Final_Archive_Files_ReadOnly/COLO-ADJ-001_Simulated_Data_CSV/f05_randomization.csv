@@ -1,0 +1,61 @@
+usubjid,randdtc,randstrat,arm,randelig
+COLO-ADJ-001-001,2023-03-16,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-002,2023-03-26,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-003,2023-04-02,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-004,2023-04-11,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-005,2023-04-14,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-006,2023-04-20,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-007,2023-05-07,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-008,2023-05-03,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-010,2023-05-18,Not high-risk,Arm B: Observation,Yes
+COLO-ADJ-001-011,2023-05-27,High-risk,Arm B: Observation,No
+COLO-ADJ-001-012,2023-06-04,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-013,2023-06-08,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-014,2023-06-17,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-015,2023-06-30,Not high-risk,Arm B: Observation,Yes
+COLO-ADJ-001-016,2023-07-01,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-017,2023-07-11,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-019,2023-07-29,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-020,2023-07-29,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-021,2023-08-02,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-022,2023-08-12,High-risk,Arm B: Observation,No
+COLO-ADJ-001-023,2023-08-17,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-024,2023-08-24,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-025,2023-09-06,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-026,2023-09-12,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-028,2023-09-30,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-029,2023-10-01,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-030,2023-10-10,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-031,2023-10-18,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-032,2023-10-21,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-033,2023-10-26,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-034,2023-11-08,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-035,2023-11-18,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-037,2023-11-25,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-038,2023-12-06,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-039,2023-12-16,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-040,2023-12-14,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-041,2023-12-21,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-042,2023-12-27,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-043,2024-01-09,Not high-risk,Arm B: Observation,Yes
+COLO-ADJ-001-044,2024-01-14,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-046,2024-01-28,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-047,2024-02-02,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-048,2024-02-10,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-049,2024-02-20,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-050,2024-02-26,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-051,2024-03-02,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-052,2024-03-08,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-053,2024-03-16,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-055,2024-04-03,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-056,2024-04-09,Not high-risk,Arm B: Observation,Yes
+COLO-ADJ-001-057,2024-04-13,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-058,2024-04-24,Not high-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-059,2024-05-01,High-risk,Arm A: Capecitabine,Yes
+COLO-ADJ-001-060,2024-05-07,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-061,2024-05-15,Not high-risk,Arm B: Observation,Yes
+COLO-ADJ-001-062,2024-05-20,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-063,2024-05-30,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-064,2024-06-06,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-065,2024-06-04,High-risk,Arm B: Observation,Yes
+COLO-ADJ-001-066,2024-06-19,High-risk,Arm B: Observation,Yes

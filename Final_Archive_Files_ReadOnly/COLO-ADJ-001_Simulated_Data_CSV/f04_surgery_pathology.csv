@@ -1,0 +1,61 @@
+usubjid,prdtc,prtrt,prappr,prmarg,prlnum,prlnpos,prpathdtc
+COLO-ADJ-001-001,2023-02-19,Right hemicolectomy,Laparoscopic,R0,15,0,2023-02-25
+COLO-ADJ-001-002,2023-02-21,Left hemicolectomy,Open,R0,24,0,2023-02-27
+COLO-ADJ-001-003,2023-03-10,Sigmoidectomy,Open,R0,27,0,2023-03-17
+COLO-ADJ-001-004,2023-03-13,Extended right hemicolectomy,Robotic,R0,13,0,2023-03-18
+COLO-ADJ-001-005,2023-03-23,Right hemicolectomy,Open,R0,13,0,2023-03-27
+COLO-ADJ-001-006,2023-04-05,Extended right hemicolectomy,Open,R0,20,0,2023-04-14
+COLO-ADJ-001-007,2023-04-12,Right hemicolectomy,Laparoscopic,R0,17,0,2023-04-21
+COLO-ADJ-001-008,2023-04-17,Sigmoidectomy,Open,R0,8,0,2023-04-26
+COLO-ADJ-001-010,2023-04-29,Right hemicolectomy,Laparoscopic,R0,20,0,2023-05-06
+COLO-ADJ-001-011,2023-04-30,Sigmoidectomy,Robotic,R0,23,0,2023-05-09
+COLO-ADJ-001-012,2023-05-04,Extended right hemicolectomy,Open,R0,10,0,2023-05-09
+COLO-ADJ-001-013,2023-06-13,Right hemicolectomy,Open,R0,17,0,2023-06-20
+COLO-ADJ-001-014,2023-05-30,Sigmoidectomy,Robotic,R0,22,0,2023-06-03
+COLO-ADJ-001-015,2023-04-16,Extended right hemicolectomy,Laparoscopic,R0,28,0,2023-04-23
+COLO-ADJ-001-016,2023-05-28,Transverse colectomy,Laparoscopic,R0,14,0,2023-06-03
+COLO-ADJ-001-017,2023-06-15,Sigmoidectomy,Open,R0,8,0,2023-06-22
+COLO-ADJ-001-019,2023-06-27,Sigmoidectomy,Laparoscopic,R0,18,1,2023-07-03
+COLO-ADJ-001-020,2023-06-30,Right hemicolectomy,Open,R0,17,0,2023-07-04
+COLO-ADJ-001-021,2023-07-12,Transverse colectomy,Open,R0,26,0,2023-07-20
+COLO-ADJ-001-022,2023-07-13,Extended right hemicolectomy,Laparoscopic,R0,16,0,2023-07-22
+COLO-ADJ-001-023,2023-07-31,Sigmoidectomy,Robotic,R0,27,0,2023-08-08
+COLO-ADJ-001-024,2023-08-04,Left hemicolectomy,Robotic,R0,20,0,2023-08-10
+COLO-ADJ-001-025,2023-08-08,Transverse colectomy,Open,R0,21,0,2023-08-17
+COLO-ADJ-001-026,2023-08-21,Sigmoidectomy,Robotic,R0,26,0,2023-08-26
+COLO-ADJ-001-028,2023-08-29,Extended right hemicolectomy,Robotic,R0,23,0,2023-09-05
+COLO-ADJ-001-029,2023-09-10,Left hemicolectomy,Robotic,R0,17,0,2023-09-14
+COLO-ADJ-001-030,2023-09-11,Sigmoidectomy,Robotic,R0,24,0,2023-09-15
+COLO-ADJ-001-031,2023-09-20,Left hemicolectomy,Robotic,R0,28,0,2023-09-28
+COLO-ADJ-001-032,2023-09-18,Transverse colectomy,Robotic,R0,17,0,2023-09-26
+COLO-ADJ-001-033,2023-10-01,Extended right hemicolectomy,Open,R0,22,0,2023-10-06
+COLO-ADJ-001-034,2023-09-30,Transverse colectomy,Open,R0,21,0,2023-10-09
+COLO-ADJ-001-035,2023-10-15,Transverse colectomy,Robotic,R0,28,0,2023-10-24
+COLO-ADJ-001-037,2023-10-27,Right hemicolectomy,Laparoscopic,R0,17,0,2023-11-05
+COLO-ADJ-001-038,2023-10-31,Extended right hemicolectomy,Open,R0,10,0,2023-11-04
+COLO-ADJ-001-039,2023-11-16,Sigmoidectomy,Open,R0,21,0,2023-11-20
+COLO-ADJ-001-040,2023-11-22,Transverse colectomy,Laparoscopic,R0,14,0,2023-11-26
+COLO-ADJ-001-041,2023-12-04,Transverse colectomy,Open,R0,17,0,2023-12-13
+COLO-ADJ-001-042,2023-12-04,Left hemicolectomy,Open,R1,18,0,2023-12-11
+COLO-ADJ-001-043,2023-12-08,Transverse colectomy,Laparoscopic,R0,24,0,2023-12-12
+COLO-ADJ-001-044,2023-12-21,Extended right hemicolectomy,Laparoscopic,R0,14,0,2023-12-30
+COLO-ADJ-001-046,2023-12-25,Sigmoidectomy,Robotic,R0,22,24,2023-12-31
+COLO-ADJ-001-047,2024-01-14,Sigmoidectomy,Robotic,R0,19,0,2024-01-18
+COLO-ADJ-001-048,2024-01-19,Transverse colectomy,Open,R0,20,0,2024-01-28
+COLO-ADJ-001-049,2024-01-19,Left hemicolectomy,Open,R0,16,0,2024-01-24
+COLO-ADJ-001-050,2024-02-03,Extended right hemicolectomy,Open,R0,21,0,2024-02-11
+COLO-ADJ-001-051,2024-02-09,Extended right hemicolectomy,Laparoscopic,R0,15,0,2024-02-13
+COLO-ADJ-001-052,2024-02-19,Sigmoidectomy,Laparoscopic,R0,17,0,2024-02-26
+COLO-ADJ-001-053,2024-02-12,Extended right hemicolectomy,Robotic,R0,20,0,2024-02-19
+COLO-ADJ-001-055,2024-03-04,Extended right hemicolectomy,Laparoscopic,R0,21,0,2024-03-13
+COLO-ADJ-001-056,2024-03-03,Extended right hemicolectomy,Open,R0,25,0,2024-03-12
+COLO-ADJ-001-057,2024-03-21,Left hemicolectomy,Open,R0,19,0,2024-03-29
+COLO-ADJ-001-058,2024-03-22,Left hemicolectomy,Laparoscopic,R0,25,0,2024-03-31
+COLO-ADJ-001-059,2024-04-02,Extended right hemicolectomy,Robotic,R0,15,0,2024-04-10
+COLO-ADJ-001-060,2024-04-03,Sigmoidectomy,Open,R0,20,0,2024-04-11
+COLO-ADJ-001-061,2024-04-19,Right hemicolectomy,Robotic,R0,19,0,2024-04-25
+COLO-ADJ-001-062,2024-04-18,Sigmoidectomy,Open,R0,24,0,2024-04-27
+COLO-ADJ-001-063,2024-05-02,Right hemicolectomy,Open,R0,20,0,2024-05-08
+COLO-ADJ-001-064,2024-05-12,Extended right hemicolectomy,Laparoscopic,R0,15,0,2024-05-19
+COLO-ADJ-001-065,2024-05-06,Left hemicolectomy,Open,R0,16,0,2024-05-13
+COLO-ADJ-001-066,2024-05-19,Right hemicolectomy,Laparoscopic,R0,11,0,2024-05-26
