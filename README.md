@@ -129,7 +129,7 @@ Simple rules run in Excel while data is typed. Rules that compare fields or form
 | Decision | Detail |
 |---|---|
 | Subject IDs | COLO-ADJ-001-001 to COLO-ADJ-001-080, system-assigned. The range leaves room for screen failures; 66 IDs were used |
-| Staging | AJCC 8th edition for stage II substaging (the protocol does not state an edition) |
+| Staging | AJCC 8th Edition, as explicitly specified in the study protocol (Section 7 – Data to be collected). |
 | Weight and BSA | Weight is collected once per visit (F06); height once (F01). BSA for dosing uses the weight at Randomization / Cycle 1 Day 1 |
 | Recurrence and follow-up | Disease recurrence and treatment discontinuation do not end study follow-up. The treatment discontinuation reason is recorded separately from the follow-up status |
 | Seriousness | Six Yes/No items (death, hospitalization, life-threatening, disability, congenital anomaly, other medically important) |
