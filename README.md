@@ -29,33 +29,56 @@ The protocol was written by the author, using a published systematic review of a
 
 ## If you have five minutes
 
-1. Protocol summary and Schedule of Assessments (`01_Protocol`)
-2. Edit check specification (`02_CRF_and_Specs`)
-3. Query log and corrections with audit trail (`06_Queries_and_Reconciliation`)
-4. Summary report (`07_Reports_and_Lock`)
+1. Study protocol and study documents (`Study_Documents`)
+2. Edit check specification and UAT testing (`UAT_and_SQL_Checks`)
+3. Query log (`Query_Management`)
+4. Data corrections and audit trail (`Data_Correction_and_Audit_Trail`)
+5. Summary report and database lock checklist (`Reports_and_Database_Lock`)
 
 ## Repository contents
 
-```
-01_Protocol/
-    Study protocol v1.1 (Word and PDF)
-02_CRF_and_Specs/
-    eCRF design workbook (12 forms, data specifications, version history)
-    Data entry workbook (eCRF build with validation rules)
-    Edit check specification (58 active checks, change log)
-    CDASH mapping
-    UAT Part 1 (Excel entry rules) and UAT Part 2 (SQL checks)
-03_Data_Management_Plan/
-    Data Management Plan v1.0 (Word), structured on the ACDM template
-04_Data/
-    Simulated data (12 CSV files, filled data entry workbook) and central lab file
-05_SQL_Checks/
-    Table creation script, SQL checks, UAT test data, load template
-06_Queries_and_Reconciliation/
-    Query log, lab reconciliation SQL, corrections with audit trail
-07_Reports_and_Lock/
-    Summary report, database lock checklist
-```
+**Study_Documents/**
+- Study Protocol v1.1 (Word and PDF)
+- CRF Design Workbook (12 forms)
+- CDASH Mapping Specification
+- Data Management Plan
+
+**Data_Entry_and_Validation/**
+- Data Entry Workbook with validation rules
+
+**UAT_and_SQL_Checks/**
+- Table creation SQL script
+- SQL edit checks
+- UAT Part 2 test data
+- Edit Check Specification
+- UAT Part 1 Excel test file
+- UAT Part 2 Excel test file
+
+**Simulated_Data/**
+- Simulated study data CSV files
+
+**Query_Management/**
+- Query Log
+
+**Lab_Reconciliation/**
+- Central laboratory reconciliation SQL script
+- Lab Reconciliation workbook
+
+**Data_Correction_and_Audit_Trail/**
+- Data correction SQL script
+- Audit Trail workbook
+
+**Reports_and_Database_Lock/**
+- Summary Report
+- Database Lock Checklist
+- Final lock documentation
+
+**Screenshots_and_Evidence/**
+- Screenshots and evidence of validation, UAT, SQL checks, query review, data corrections and reconciliation
+
+**Final_Archive_Files_ReadOnly/**
+- Archived simulated data CSV files
+- Archived Audit Trail workbook
 
 ## Workflow
 
