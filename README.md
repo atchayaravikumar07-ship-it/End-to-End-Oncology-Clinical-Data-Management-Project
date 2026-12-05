@@ -1,6 +1,6 @@
 # End-to-End Clinical Data Management Project: Stage II Colon Cancer Trial (Simulated Study)
 
-**Prepared by:** Atchaya R | **Date:** November 2026
+**Prepared by:** Atchaya R | **Date:** December 2026
 
 > Simulated study for training purposes. No real patient data.
 
@@ -117,8 +117,8 @@ Simple rules run in Excel while data is typed. Rules that compare fields or form
 - **Not a real EDC.** Data entry rules run in Excel and cross-form checks run in PostgreSQL. Excel validation does not run on pasted values (shown in UAT test E052).
 - **No source documents or laboratory reports exist.** All site responses, laboratory communications and corrections in the query log are simulated.
 - **SAE reconciliation** was not performed because no safety database is simulated.
-- - **Some CDASH highly recommended items are not collected as separate fields:** the medical condition term and disposition category.
--- -- **Eligibility data:** F02 records each individual inclusion and exclusion criterion as Yes/No, while F05 records the overall eligibility confirmation (RANDELIG) as Yes/No.
+-  **Some CDASH highly recommended items are not collected as separate fields:** the medical condition term and disposition category.
+-  **Eligibility data:** F02 records each individual inclusion and exclusion criterion as Yes/No, while F05 records the overall eligibility confirmation (RANDELIG) as Yes/No.
 - Allowed ranges and thresholds are working design values for this study, and not all are protocol-defined.
 - Dates are full dates only, and the time of vital signs is not collected.
 - Capecitabine doses in the simulated data are illustrative and are not clinical guidance.
