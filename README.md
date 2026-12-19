@@ -165,6 +165,4 @@ Protocol review, CRF design, CDASH mapping, edit check specification, user accep
 
 Protocol v1.1, Data Management Plan v1.0.
 
-## Note on AI assistance
 
-Claude (Anthropic) was used to assist with drafting project documents, selected SQL queries, and generating simulated study data. The study design, CDASH mapping, validation of project deliverables, execution of SQL checks, and verification of results were performed by the author. The project reflects my understanding of clinical data management workflows and my practical application of CDM concepts through independent review, testing, and verification.
